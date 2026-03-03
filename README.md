@@ -1,79 +1,96 @@
-# Hi, I'm Hitesh Prajapati 👋
+# Hitesh Prajapati
 
-Full Stack Developer building structured, production-oriented web applications with **ASP.NET Core** and **Angular**.
+Full Stack Engineer specializing in production-grade web systems built with ASP.NET Core and Angular.
 
-I focus on designing secure backend systems, maintaining clean architectural boundaries, and integrating them with scalable frontend applications.
-
----
-
-## 🚀 Current Focus
-
-- Clean Architecture in ASP.NET Core
-- Secure Authentication (JWT + Refresh Tokens)
-- Role-Based Authorization
-- REST API Design Best Practices
-- Angular Modular Architecture
-- Dockerized Development Environments
+I focus on building structured, secure, and scalable applications with clear architectural boundaries.  
+My work prioritizes maintainability, explicit design decisions, and long-term system integrity over quick feature delivery.
 
 ---
 
-## 🏗 Flagship Project (In Progress)
+## Core Engineering Focus
 
-### 🔐 Secure Modular Task Management Platform
+- Clean Architecture & Layered System Design
+- Authentication & Authorization (JWT, Refresh Tokens, RBAC)
+- Scalable REST API Design
+- Angular Modular Feature Architecture
+- Environment Consistency via Docker
+- Explicit Dependency Management & Separation of Concerns
 
-A production-style full stack system designed with:
+---
 
-- ASP.NET Core Web API (Clean Architecture)
+## Flagship System (Active Development)
+
+### Secure Modular Task Management Platform
+
+A production-oriented full stack platform engineered to reflect real-world architectural standards.
+
+**Backend**
+- ASP.NET Core Web API
+- Clean Architecture (Domain / Application / Infrastructure / API)
 - Entity Framework Core
-- JWT Authentication with Refresh Tokens
-- Angular Frontend with Modular Structure
-- Global Exception Handling & Logging
-- Docker-Based Setup
+- JWT Authentication with Refresh Token Rotation
+- Role-Based Access Control
+- Global Exception Handling & Structured Logging
 
-The goal is to simulate real-world production standards rather than tutorial-level implementations.
+**Frontend**
+- Angular with Modular Feature Isolation
+- Route Guards & HTTP Interceptors
+- Scalable Component Structure
+- Typed Service Layer
+
+**Infrastructure**
+- Dockerized Development Environment
+- Configuration Isolation per Environment
+- Structured Logging Strategy
+
+This system is intentionally built to simulate production constraints, enforce architectural discipline, and reflect scalable engineering practices.
 
 ---
 
-## 🧠 Engineering Approach
+## Engineering Principles
 
-- Architecture before features  
-- Clarity over cleverness  
-- Consistency over bursts of motivation  
-- Build systems, not demos  
+- Architecture before implementation
+- Strong boundaries between layers
+- Explicit over implicit behavior
+- Predictable systems over clever shortcuts
+- Long-term maintainability over short-term convenience
 
 ---
 
-## 🛠 Tech Stack
+## Technology Stack
 
 ### Backend
 - ASP.NET Core
 - C#
 - Entity Framework Core
-- JWT Authentication
-- RESTful API Design
+- RESTful API Standards
+- Secure Authentication Patterns
 
 ### Frontend
 - Angular
 - TypeScript
 - SCSS
+- Feature-Based Modular Design
 
-### Other Tools
+### Infrastructure & Tooling
 - Docker
-- Git
-- GitHub
+- Git & GitHub
 - SQL
+- Structured Logging
 
 ---
 
-## 📈 2026 Roadmap
+## 2026 Technical Direction
 
-- Advanced ASP.NET Core internals
-- Performance optimization
-- Distributed system fundamentals
-- Production-grade deployment practices
+- Deep dive into ASP.NET Core internals
+- Performance optimization & profiling
+- Distributed systems fundamentals
+- Production deployment workflows
+- Advanced system design patterns
 
 ---
 
-## 📫 Connect
+## Connect
 
-- LinkedIn: [https://www.linkedin.com/in/hitesh-prajapati-211227224](https://www.linkedin.com/in/hitesh-prajapati-a865402b1/)
+LinkedIn  
+https://www.linkedin.com/in/hitesh-prajapati-a865402b1
